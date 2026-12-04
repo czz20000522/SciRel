@@ -4,7 +4,7 @@ SciRel has three roles. Each has one entry skill and its own acceptance standard
 
 | Role | What it does | Entry skill | Done when |
 | --- | --- | --- | --- |
-| **Supplier** | Extracts a source's core relations into an extraction package in SciReL's final form | [`scientific-computation-asset-extraction`](extraction/scientific-computation-asset-extraction/SKILL.md) | The package's patch passes the full check on the frozen commit, and its manifest and disposition reconcile with the relation count |
+| **Supplier** | Extracts reusable capabilities from a full source or for a specific problem | [`scientific-computation-asset-extraction`](extraction/scientific-computation-asset-extraction/SKILL.md) | An independent candidate ships editable implementations and passes its installed tests without the source project. A package for integration additionally reconciles each relation and passes the full check on the frozen commit. |
 | **Merger** | Brings extraction packages into the library: package checks, contract, tests, review, documents | [`scirel-integration`](development/integration/scirel-integration/SKILL.md) | [`scirel-acceptance`](development/scirel-acceptance/SKILL.md) is green, code follows [`scirel-code-style`](development/scirel-code-style/SKILL.md), and the contract, implementation and tests agree |
 | **Consumer** | A user's agent answers a question with the delivered package | [`scirel-solving`](development/usage/scirel-solving/SKILL.md) | The report passes its validator and a physicist can follow it; [`scirel-outbound-evaluation`](development/scirel-outbound-evaluation/SKILL.md) measures this for maintainers |
 
@@ -19,7 +19,7 @@ SciRel has three roles. Each has one entry skill and its own acceptance standard
 
 | Skill | Use |
 | --- | --- |
-| `extraction/scientific-computation-asset-extraction` | Entry: skeleton, comparison, final-form implementation, extraction package |
+| `extraction/scientific-computation-asset-extraction` | Entry: source extraction, problem-directed tracing, and frozen-baseline packaging |
 | `extraction/scientific-requirements-extraction` | Independent: capability problems for the problem bank |
 
 ## Merger

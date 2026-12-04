@@ -1,0 +1,42 @@
+[
+  {
+    "file": "hydhel.pdf",
+    "version": "2020-01-13",
+    "locator": "H.2, pp. 109, 122",
+    "url": "https://www.eirene.de/Documentation/hydhel.pdf",
+    "sha256": "f55acd63ea99533275354b75eb4015c7510adbfe9753b5819e287c72715fd19b",
+    "distribution": "maintainer copy; cite publicly"
+  },
+  {
+    "file": "ryutov2011.pdf",
+    "version": "Phys. Plasmas 18 (2011) 092301",
+    "locator": "section VIII.C, p. 092301-21, eqs. 89-90",
+    "url": "https://w3fusion.ph.utexas.edu/ifs/ifsreports/IFSR%201401.pdf",
+    "sha256": "30fc04f81d83224c4c8e345f4b6c5e905f768d5d69235c8fcae92d66c65b8021",
+    "distribution": "maintainer copy; cite publicly"
+  },
+  {
+    "file": "southwood1993.pdf",
+    "version": "JGR 98 (1993) 9181-9187",
+    "locator": "p. 9182, eqs. 1-3",
+    "url": "https://www-thphys.physics.ox.ac.uk/people/AlexanderSchekochihin/notes/LESHOUCHES15/SouthwoodKivelson93_Mirror.pdf",
+    "sha256": "1deed007dad2c536e33fccfa6871c512be42a5d9ea13712609900a9aa70173ec",
+    "distribution": "maintainer copy; cite publicly"
+  },
+  {
+    "file": "flychk-manual.pdf",
+    "version": "November 2008",
+    "locator": "section II.A, PDF pp. 5-6",
+    "url": "https://nlte.nist.gov/FLY/Doc/Manual_FLYCHK_Nov08.pdf",
+    "sha256": "fd04ee936b0cfe6fe332d5ea47d54bd360a72093bf97f4484285119bd257b615",
+    "distribution": "maintainer copy; cite publicly"
+  },
+  {
+    "file": "cubspl.f",
+    "version": "PPPACK source as retrieved 2026-12-04",
+    "locator": "cubspl, ibcbeg=2, lines 60-63",
+    "url": "https://www.netlib.org/pppack/cubspl.f",
+    "sha256": "6257e4d558b8416527744534a4fb7a2bdf2a329cad25a3d2e68fa816e790ff89",
+    "distribution": "maintainer copy; cite publicly"
+  }
+]

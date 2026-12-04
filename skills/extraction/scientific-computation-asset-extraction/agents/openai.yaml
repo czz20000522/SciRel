@@ -1,6 +1,6 @@
 interface:
-  display_name: "Scientific Asset Extraction"
-  short_description: "Extract a source's core relations into a SciReL extraction package"
-  default_prompt: "Use $scientific-computation-asset-extraction to find the source's skeleton, compare it with the frozen SciReL contracts, and deliver an extraction package."
+  display_name: "科学计算项目拆解"
+  short_description: "从整项目或指定问题中提取可独立运行并可交接的能力"
+  default_prompt: "用 $scientific-computation-asset-extraction 拆解项目，按完成条件交付可运行、可修改的能力包。"
 policy:
   allow_implicit_invocation: true

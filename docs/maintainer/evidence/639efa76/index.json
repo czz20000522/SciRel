@@ -1,0 +1,1246 @@
+{
+  "frozen_wheel": "c264cb0897551b830b4bb68b86522507f6d1aad2827f571ac2de6284f957143e",
+  "first_review_zip_sha256": "25878876933a675e46dd2aaedd127461fa53e27324d4cbd14f6e79560d27effe",
+  "operators": [
+    {
+      "asset_id": "scirel.closures.boltzmann-quasineutrality",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.closures.discrete-vector-error-feedback",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.closures.hall-two-fluid-pressure",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.closures.quasineutral-potential",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.closures.quasineutral-reference-density",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.closures.reduced-hall-drift",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.closures.tabulated-pressure",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.collisions.atomic-hydrogen-1s-radiative-recombination-rate-coefficient",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.collisions.atomic-hydrogen-charge-exchange-cross-section",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.collisions.atomic-hydrogen-collision-matrices",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.collisions.atomic-hydrogen-elastic-cross-section",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.collisions.atomic-hydrogen-omega-frequencies",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.collisions.atomic-molecular-hydrogen-elastic-cross-section",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.collisions.fast-ion-stopping-increment",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.collisions.janev-electron-impact-ionization-rate",
+      "first_material_review": "partial",
+      "round_two": "ionization.md"
+    },
+    {
+      "asset_id": "scirel.collisions.maxwellian-relative-speed-rate-average",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.collisions.molecular-hydrogen-charge-exchange-cross-section",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.collisions.molecular-hydrogen-charge-exchange-rate-coefficient",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.collisions.molecular-hydrogen-collision-matrices",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.collisions.molecular-hydrogen-elastic-cross-section",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.collisions.molecular-hydrogen-omega-frequencies",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.collisions.normalized-momentum",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.collisions.proton-atomic-hydrogen-elastic-cross-section",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.collisions.proton-molecular-hydrogen-elastic-cross-section",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.collisions.relativistic-maxwellian-bessel-closure",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.collisions.thermal-electron-momentum",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.configurations.brb",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.configurations.trex-coil",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.configurations.wham",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.diagnostics.equilibrium-synthesis-diagnostics",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.diagnostics.firehose-mirror-margins",
+      "first_material_review": "partial",
+      "round_two": "margins.md"
+    },
+    {
+      "asset_id": "scirel.diagnostics.observation-residuals",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.diagnostics.parallel-pressure-residual",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.diagnostics.picard-flux-residual",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.diagnostics.pointwise-firehose-margin",
+      "first_material_review": "partial",
+      "round_two": "margins.md"
+    },
+    {
+      "asset_id": "scirel.diagnostics.species-absorption-fraction",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.dielectric.cold-plasma-tensor",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.electromagnetism.arbitrary-points",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.electromagnetism.circular-filament-green",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.electromagnetism.device",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.electromagnetism.green-response-matrices",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.electromagnetism.loop-flux-matrix",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.electromagnetism.magnet-ring",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.electromagnetism.rectangular-coil",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.equilibrium.anisotropic-force-balance",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.equilibrium.anisotropic-picard-feedback",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.equilibrium.anisotropic-toroidal-current",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.equilibrium.axisymmetric-anisotropic-picard",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.equilibrium.axisymmetric-picard-update",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.equilibrium.compute-equilibrium",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.equilibrium.free-boundary-anisotropic-picard",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.equilibrium.isotropic-picard-step",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.equilibrium.isotropic-pressure-flux",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.equilibrium.kinetic-mirror-hall-equilibrium",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.equilibrium.pressure-flux-state",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.equilibrium.reduced-hall-anisotropic-picard",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.field.circular-filament-green",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.field.coil-green-geometry",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.field.complete-elliptic-integrals-approx",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.field.current-green-superposition",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.field.dense-axisymmetric-green",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.field.filament-coil-green-field",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.field.filament-vacuum-field",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.field.ideal-conductor-boundary",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.field.mirror-plasma-green",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.field.multi-coil-vacuum-field",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.field.permanent-ring-filaments",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.field.poloidal-field-from-flux",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.field.poloidal-field-magnitude",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.field.rectangular-coil-filaments",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.fusion.dd-neutron-lab-energy",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.fvm.cell-variable",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.fvm.convection",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.fvm.diffusion",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.fvm.theta-step",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.arclength-derivative",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.axisymmetric-equilibrium-grid-mapping",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.axisymmetric-equilibrium-grid-support",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.boundary",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.contour-points",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.fieldline",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.fieldline-set",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.flux-surface-inverse-field-average",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.flux-surface-profile",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.helper-contour-points",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.helper-fieldline",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.masked-toroidal-volume",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.material-support-classification",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.meridional-polar-forward",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.meridional-polar-inverse",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.nonuniform-derivatives",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.nonuniform-first-derivative",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.parse-segment",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.path-distance",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.planar-wavevector-projection",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.point-nearest",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.points-mesh",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.polynomial-fit",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.r-chord",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.rect-mesh",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.rectangular-nearest",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.rectangular-spline",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.regular-grid",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.rotate",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.scalar-reflection",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.scattered-linear",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.select-fieldline",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.spherical-r-chord",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.theta-chord",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.weighted-line-integral",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.geometry.z-chord",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.inference.anisotropic-parameter-optimization",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.inference.anisotropic-trial-evaluation",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.inference.latin-hypercube-sampling",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.io.eqdsk-class",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.io.read-eqdsk",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.io.read-geqdsk",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.io.write-eqdsk",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.bessel-gamma",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.dielectric-diagnostics",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.dielectric-response",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.fluid-bonk-search",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.fluid-case-state",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.fluid-dispersion-matrix",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.fluid-dispersion-response",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.fluid-em-matrix",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.fluid-em-spectrum",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.fluid-special-functions",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.fluid-wavevector-eigensolve",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.fluid-wavevector-scan",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.gamma-lpole-coefficients",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.generalized-dispersion",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.generalized-expression-differentiation",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.generalized-hilbert",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.generalized-residual",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.generalized-root-scans",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.generalized-small-k",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.gpdf-cauchy-transform",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.hydrogen-saha-equilibrium-population",
+      "first_material_review": "unresolved",
+      "round_two": "saha.md"
+    },
+    {
+      "asset_id": "scirel.kinetic.kinetic-dispersion-relation",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.kinetic-wavevector-roots",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.kinetic-wavevector-scan",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.maxwellian-electrostatic-mode",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.maxwellian-electrostatic-solver",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.multifluid-deck",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.multifluid-equilibrium",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.multifluid-frequency-pencil",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.multifluid-frequency-solve",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.multifluid-relative-rate-equilibrium",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.multifluid-scan",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.parallel-em-continuation",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.parallel-em-residual",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.plasma-dispersion-function",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.rational-default-deck",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.rational-em-coordinates",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.rational-equilibrium",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.rational-jpole-coefficients",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.rational-jpole-evaluate",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.rational-jpole-grid-coordinates",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.rational-point-matrix",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.rational-pole-table",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.rational-solve-matrix",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.rational-z-poles",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.relativistic-codrift-generalized-spectrum",
+      "first_material_review": "unresolved",
+      "round_two": "spectrum.md"
+    },
+    {
+      "asset_id": "scirel.kinetic.ronnmark-r-function",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.species-equilibrium-scales",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.spectral-dispersion-scan",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.spectral-plasma-state",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.spectral-temporal-matrix",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.spectral-temporal-spectrum",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.vp-diagnostic",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.vp-distribution",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.vp-envelope",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.vp-evolve",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.vp-field",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.vp-init",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.vp-landau",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.vp-rhs",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.vp-rk4-step",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.kinetic.z-pole-coefficients",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.mirror.frank-egedal-hot-ion-moments",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.mirror.frank-egedal-pressure-closure",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.mirror.frank-egedal-pressure-state",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.mirror.frank-egedal-radial-envelope",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.mirror.frank-egedal-source-projection",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.mirror.grid-mirror-kinetic-closure",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.mirror.loss-cone-spectrum",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.mirror.mirror-ambipolar-potential",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.mirror.mirror-constrained-moments",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.mirror.mirror-invariant-distribution",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.mirror.mirror-quasineutral-closure",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.mirror.mirror-total-pressure",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neoclassical.bootstrap-coefficients",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neoclassical.bootstrap-current",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neutrals.adaptive-neutral-velocity-mesh",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neutrals.atomic-alpha-contraction",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neutrals.atomic-scattered-sources-reduction",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neutrals.axisymmetric-neutral-moments",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neutrals.compensated-shifted-maxwellian",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neutrals.cross-mesh-distribution-interpolation",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neutrals.cross-mesh-scalar-interpolation",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neutrals.cylindrical-velocity-quadrature",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neutrals.elastic-frequency-channels",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neutrals.elastic-regeneration-aggregation",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neutrals.generation-accumulation-update",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neutrals.generation-density-reduction",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neutrals.incoming-boundary-flux-normalization",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neutrals.molecular-alpha-contraction",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neutrals.molecular-scattered-sources-reduction",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neutrals.neutral-boltzmann-rhs",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neutrals.neutral-generation-propagation",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neutrals.neutral-generation-stopping",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neutrals.neutral-total-collision-frequency",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neutrals.neutral-upwind-transport-coefficients",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neutrals.outer-convergence",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neutrals.outer-seed-convergence",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neutrals.shifted-maxwellian-seed",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neutrals.simple-charge-exchange-source",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neutrals.spatial-source-shape-normalization",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neutrals.terminal-conservation-diagnostic",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neutrals.terminal-energy-transfer-reduction",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neutrals.terminal-flux-velocity-reduction",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neutrals.terminal-heat-flux-reduction",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neutrals.terminal-ion-state-reduction",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neutrals.terminal-pressure-temperature-reduction",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neutrals.thermal-speed-scale",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.neutrals.velocity-slice-moment-compensation",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.numerics.basis-matrix",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.numerics.bilinear-grid-sampling",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.numerics.build-basis",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.numerics.clamped-cubic-spline",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.numerics.complex-rectilinear-interpolation",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.numerics.face-to-cell",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.numerics.faddeeva",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.numerics.first-clamped-cubic-spline",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.numerics.modal-projection",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.numerics.natural-cubic-spline",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.numerics.orthonormal-modal-basis",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.numerics.second-clamped-cubic-spline",
+      "first_material_review": "unresolved",
+      "round_two": "spline.md"
+    },
+    {
+      "asset_id": "scirel.numerics.truncated-svd-inverse",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.physics.coulomb-ee",
+      "first_material_review": "partial",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.physics.coulomb-ei",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.physics.coulomb-ii",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.physics.dilution",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.physics.thermal-energy",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.plasma.fast-ion-heating",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.source.exponential",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    },
+    {
+      "asset_id": "scirel.source.gaussian",
+      "first_material_review": "supported-within-scope",
+      "round_two": null
+    }
+  ]
+}
