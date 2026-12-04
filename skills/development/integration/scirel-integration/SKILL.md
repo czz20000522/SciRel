@@ -1,34 +1,21 @@
 ---
 name: scirel-integration
-description: Merge-line method for bringing an extraction package into SciRel — validate the package, judge each manifest verdict, file decided tickets, answer every open review comment, and never rewrite the extractor's work.
+description: Merge-line method for bringing an extraction package into SciRel — validate the package, judge each manifest verdict, file decided tickets, answer every open review comment, and prepare admitted changes for distribution.
 ---
 
 # SciRel merge line
 
-The merge line consumes an **extraction package** and decides whether it enters
-the library. It judges and reviews; it does not re-extract, does not repair a
-defective package, and does not fill in an expert decision. The rules behind
-this method are in [`docs/maintainer/supply-pipeline.md`](../../../../docs/maintainer/supply-pipeline.md)
-sections 5–7; read them once before using this skill.
+The merge line receives the editable candidate from extraction, reviews the implementation and tests, and decides which changes enter SciRel. Keep the received archive intact. Review and edit an identified working copy so a change can be compared with the producer's result. Read [the shared operating contract](../../references/scirel-development-core.md) and [the supply pipeline](../../../../docs/maintainer/supply-pipeline.md) sections 5–7.
 
-Read the shared operating contract once if this task mode has not loaded it:
-[the shared operating contract](../../references/scirel-development-core.md).
+## Receive and replay
 
-## Inputs
-
-The only input is an extraction package. Its format is defined in
-`supply-pipeline.md` section 5: `manifest.md` (one row per capability: contract
-id, domain, layer, family, and one of the four comparison verdicts),
-`disposition.md` (one line per un-extracted part and why), `tickets/`, and the
-candidate assets with their contracts and tests.
-
-Run `scripts/validate_extraction_package.py` first. A format failure is a
-package defect: return the defect list to the extraction line and let a new
-extraction agent continue from the archived package. Do not repair frozen
-controls in place, do not rerun valid science for a packaging defect, and do not
-edit the package to make the validator pass.
+- **Independent candidate.** Follow the run instructions inside the received package. In a fresh environment, use its editable implementation, declared dependencies, data and tests to reproduce each capability with the source project removed. Map each result to its implementation and test. If anything needed for replay is missing, return the exact gap.
+- **Bind a replayed candidate.** Choose a frozen SciRel commit and compare each relation using the verdicts below. Carry the selected implementation, tests, runtime data, terms and evidence into the working copy. After an edit, rerun the affected tests and derive the SciRel contract from the resulting API. Record the original candidate and source-to-destination mapping in private evidence. Generate the patch with `git format-patch` and record the frozen commit, verdicts and comparison results in the package layout defined in section 5 of the supply pipeline. During an intake freeze, keep the results as a method trial.
+- **Frozen package (`patch/`, frozen commit in `PACKAGE.md`).** Run `python3 scripts/dev.py run --exclusive python -B scripts/validate_extraction_package.py <package> --repo .` in the receiving clone. Apply the scientific review and merge checks below to the tested candidate.
 
 ## Judge each verdict
+
+Independently establish the basis for each retained scientific claim, including candidates received as code alone. Trace the relevant equation, manual section or dataset to the implemented calculation and its assumptions. In the public contract, tell the reader why the relation holds, when to use it, and how its inputs and outputs connect to other operators. Record unresolved claims and the evidence needed to settle them.
 
 Walk `manifest.md` row by row. Each verdict is one of four values and each has
 one required action:
